@@ -164,6 +164,25 @@ Check::fraction ()
   return fraction;
 }
 
+struct PositiveFraction : public Check
+{
+  bool verify (const double value, Treelog& msg) const
+  {
+    if (value > 0.0 && value <= 1.0)
+      return true;
+
+    msg.error ("Value must be a positive fraction ]0;1]");
+    return false;
+  }
+};
+
+const Check& 
+Check::positive_fraction ()
+{
+  static PositiveFraction positive_fraction;
+  return positive_fraction;
+}
+
 struct DS_class : public Check
 {
   bool verify (const double value, Treelog& msg) const

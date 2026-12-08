@@ -274,7 +274,7 @@ SoilWater::set_tertiary (const std::vector<double>& Theta_p,
 }
 
 void 
-SoilWater::tick_source (const Geometry& geo, const Soil& soil, Treelog& msg) // FIXME: Why is msg not used?
+SoilWater::tick_source (const Geometry& geo, const Soil& soil, Treelog&)
 {
   const size_t cell_size = geo.cell_size ();
 

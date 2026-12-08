@@ -144,6 +144,8 @@ struct ReactionPython : public Reaction
 	  kwargs["SMB_C"] = organic_matter.get_smb_c_at (i);
 	if (extra.find ("ORG_C") != extra.end ())
 	  kwargs["ORG_C"] = organic_matter.get_org_c_at (i);
+	if (extra.find ("dt") != extra.end ())
+	  kwargs["dt"] = dt;
 
 	try
 	  {
@@ -492,6 +494,7 @@ Options include:\n\
   CO2_C_fast [g C/cm^3 V/]: Fast CO2 production rate per system volume.\n\
   SMB_C [g C/cm^3 V]: Fast pool SMB carbon per system volume.\n\
   ORG_C [g C/cm^3 V]: Stationary carbon per system volume.\n\
+  dt [h]: Length of timestep.\n\
 ");
     static struct ExtraCheck : public VCheck::Enum
     {
@@ -510,6 +513,7 @@ Options include:\n\
 	add ("CO2_C_fast");
 	add ("SMB_C");
 	add ("ORG_C");
+	add ("dt");
       }
     } extra_check;
     frame.set_check ("extra", extra_check);

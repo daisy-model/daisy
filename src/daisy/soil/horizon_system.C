@@ -127,8 +127,9 @@ Typically larger mineral components (stones, pebbles).\n\
 These will be ignored by Daisy, but can be included here\n\
 to ensure the sum is 1.0.");
   frame.set ("other", 0.0);
-  frame.declare_fraction ("humus", Attribute::Const,
-                       "Humus content of soil.");
+  frame.declare ("humus", Attribute::Fraction (), Check::positive_fraction (),
+		 Attribute::Const,
+		 "Humus content of soil.");
   frame.declare_fraction ("chalk", Attribute::Const,
                        "Chalk content of soil.");
   frame.set ("chalk", 0.0);

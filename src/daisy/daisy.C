@@ -541,7 +541,7 @@ The default value is 1 hour, anything else is unlikely to work.",
   frame.set_check ("timestep", Timestep::positive ());
   frame.declare_submodule ("minimal_timestep", Attribute::OptionalState, "\
 Minimum length of timestep in simulation.\n\
-By default, this is the same as 'timestep'.",
+By default, this is one microsecond.",
                            Timestep::load_syntax);
   frame.declare ("dt", "h", Attribute::LogOnly, "\
 Current timestep used by simulation.");

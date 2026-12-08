@@ -6,6 +6,20 @@ headlines of the changes since the last version.  For more detailed
 information on changes, read the 'ChangeLog' file from the source
 release.
 
+* 7.1.15
+
+** New crop parameterizations!
+
+By C. Grønning 2025 and M.V. Schwartzkopff 2026.
+
+** You can now pass dt as extra in the "Python" reaction model.
+
+** 'max_relative_difference' obeyed in 1D Richards' solution (bug fix).
+
+Thanks HendrikKok.
+
+** Daisy gives better error message for humus = 0.
+
 * 7.1.12
 
 ** DAISYHOME now derived from exe on all platforms.

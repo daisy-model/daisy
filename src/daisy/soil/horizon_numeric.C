@@ -133,8 +133,9 @@ A horizon using explicit texture classification.")
 Fraction of particles between the corresponding numrical limits.");
     frame.set_check ("fractions", VCheck::min_size_1 ());
     
-    frame.declare_fraction ("humus", Attribute::Const,
-                         "Humus content of soil.");
+    frame.declare ("humus", Attribute::Fraction (), Check::positive_fraction (),
+		   Attribute::Const,
+		   "Humus content of soil.");
     frame.declare_fraction ("chalk", Attribute::Const,
                             "Chalk content of soil.");
     frame.set ("chalk", 0.0);
