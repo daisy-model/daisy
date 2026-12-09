@@ -9,7 +9,9 @@ target_link_options(${DAISY_BIN_NAME} PRIVATE ${LINKER_OPTIONS})
 target_link_libraries(${DAISY_BIN_NAME} PUBLIC
   cxsparse
   Boost::filesystem
-  $<$<BOOL:${DAISY_FLATPAK}>:Boost::process>
 )
+if(TARGET Boost::process)
+  target_link_libraries(${DAISY_BIN_NAME} PUBLIC Boost::process)
+endif()
 
 install(TARGETS ${DAISY_BIN_NAME} RUNTIME DESTINATION bin)

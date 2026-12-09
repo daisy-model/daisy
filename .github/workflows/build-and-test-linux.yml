@@ -15,6 +15,9 @@ jobs:
       run: |
         sudo apt-get update
         sudo apt-get install -y cmake libsuitesparse-dev libboost-filesystem-dev libgtest-dev python3-pybind11
+        if apt-cache show libboost-process-dev >/dev/null 2>&1; then
+          sudo apt-get install -y libboost-process-dev
+        fi
 
     - name: Create build dir
       run: mkdir ci-build

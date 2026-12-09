@@ -121,6 +121,9 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y cmake gnuplot libsuitesparse-dev libboost-filesystem-dev python3-pybind11 texlive-fonts-recommended texlive-latex-extra
+          if apt-cache show libboost-process-dev >/dev/null 2>&1; then
+            sudo apt-get install -y libboost-process-dev
+          fi
 
       - name: Build Linux deb package
         run: |
