@@ -1,6 +1,6 @@
 ;; Definition of oilseedradish as catch crops
 ;; The file contains two parameterizations: 
-	; One for oilseed radish sown after harvest ("OilRadish" by Grønning, 2025) 
+	; One for oilseed radish sown after harvest ("OilRadish" by GrÃ¸nning, 2025)
 	; and one for oilseed radish broadsown into cereal prior to harvest ("LessN_oilseedradish" by Schwartzkopff, 2026)
 ;; "LessN_oilseedradish" is used as OilSeedRadish per default, se bottom of file
 ;; Seed weight must be specified; otherwise, a default rate of 2.5 kg/ha is applied, following recommendations from udsaedsberegner.dk 
@@ -8,7 +8,7 @@
 
 ; ------------------ "LessN_oilseedradish" by Schwartzkopff, 2026 ------------------------
 ;;; Calibrated by M.V Schwartzkopff in the project LessN (2021-2025)
-;;; Developed as a catch crop broadsown into cereal prior to harvest, based on the oilseed radish catch crop module from Grønning et al. (2025) https://doi.org/10.1016/j.agsy.2025.104442
+;;; Developed as a catch crop broadsown into cereal prior to harvest, based on the oilseed radish catch crop module from GrÃ¸nning et al. (2025) https://doi.org/10.1016/j.agsy.2025.104442
 ;;; Dataset from Foulum (JB4) and Flakkebjerg (JB6) used for calibration 
 ;;; Dataset from Holstebro (JB1) and Guldborg (JB7) used for evaluation 
 ;;; Results of calibration and evaluation published at https://doi.org/10.1016/j.geodrs.2025.e01033 (2026)
@@ -119,13 +119,13 @@
       (TLLeafEff  (1.09 1.00) (1.40 1.00) (2.00 1.00))))
       
       
-; --------------------- "OilRadish" by Grønning, 2025 -------------------------
-;; Modification of "wrape" to oilseed radish for the CatCap project 2020-2022. Modified by Celine Grønning 2025;
+; --------------------- "OilRadish" by GrÃ¸nning, 2025 -------------------------
+;; Modification of "wrape" to oilseed radish for the CatCap project 2020-2022. Modified by Celine GrÃ¸nning 2025;
 ;;; Oilseed radish as CC sown after harvest. Calibrated to danish conditions with JB3 and JB6 soils. Should not be used as cashcrop. Fitted to DAILY weather data input (temp. response) 
 ;;; High germination rate
 
 (defcrop "OilRadish" default
-(description "Developed by Celine Grønning")
+(description "Developed by Celine GrÃ¸nning")
 (Devel default
         (EmrTSum  55) ; was 180 shalloow seeded gives faster germination
         (DS_Emr   0.01)
@@ -164,7 +164,7 @@
         (PARref   0.06)
         (PARext   0.8) ;was 0.7 to increase rate of plant cover
         ;(PARrel 0.05) ; not yet tested.      
-        (EPext    0.60) ; was 0.60 (López-urrea et al., 2020)
+        (EPext    0.60) ; was 0.60 (LÃ³pez-urrea et al., 2020)
         (HvsDS   (0.00  1) (0.34 10) (0.45 20) (0.69 60) (1.00 100) (2.00  100))); changed based on observations 
 
   (Root (rootdens "Gerwitz+Page74" (SpRtLength 100 [m/g]));Original 74 [m/g]; (SpRtLength 200[m/g])) ;) old SRL, articles Bandiera et al (2009) and Vamerali et al. (2011) show SRL around 200-250 (180-300 SD) m/g. However, it is not evident from the method description weather the taproot was included in measurements, which would otherwise bring down SRL significantly

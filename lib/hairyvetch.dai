@@ -1,8 +1,8 @@
-;;;  modification of "wclover" to hairy vetch as CC for the CatCap project 2020-2022. Modified by Celine Grønning 2025
+;;;  modification of "wclover" to hairy vetch as CC for the CatCap project 2020-2022. Modified by Celine GrÃ¸nning 2025
 ;NOTES: the model should only be used as CC sown after harvest and with termination in spring, as it is not calibrated with data as main crop. The model is calibrated on data from JB3 and JB6 over 2 years under danish weather conditions. 
 ;Fitted to DAILY weather data input (temp. response). High germination rate
 
-(defcrop "Hairy Vetch" default (description "Developed by Celine Grønning")
+(defcrop "Hairy Vetch" default (description "Developed by Celine GrÃ¸nning")
   (Devel default
          (EmrTSum 50)  
 	 (DS_Emr 0.05)  
@@ -16,7 +16,7 @@
 	  
   (LeafPhot original (Qeff 0.0500)
 	   (Fm   2.5) ;according to Tribouillois 2015, fabaceae had lower DM acquisition rates than poaceae. was 1.8
-	   (TempEff (-20 0.0001) (2.0 0.00) (4.0 0.0) (15.0 0.8) (20.0 1.00))); temperature base for calculating Degree hours is 4. Max rate is at 20 degrees (maybe FM should be increased´). Rodale institute 
+	   (TempEff (-20 0.0001) (2.0 0.00) (4.0 0.0) (15.0 0.8) (20.0 1.00))); temperature base for calculating Degree hours is 4. Max rate is at 20 degrees (maybe FM should be increasedÂ´). Rodale institute
 		    
   (Seed LAI (DSLAI05 0.3)
         ;; Added by pa 2014-07-18 to make it grow.

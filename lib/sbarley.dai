@@ -154,7 +154,7 @@
    )
 )
 
-(defcrop "LessN_SB" "Spring Barley"
+(defcrop "LessN_SB" "Spring Barley Org"
 
 ;;; Calibrated by M.V Schwartzkopff in the project LessN (2021-2025)
 ;;; Developed as a main crop, based on the Spring barley crop module and crop module calibrated in report 'D1.3 Report on Comparative study of different geographical areas, cereals and models' Andersen et al. (2021)
