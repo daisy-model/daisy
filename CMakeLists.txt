@@ -62,7 +62,7 @@ endif()
 
 if (${OS} STREQUAL "linux" AND NOT DEFINED DAISY_FLATPAK)
   set(Boost_NO_BOOST_CMAKE ON)
-  find_package(Boost 1.83 REQUIRED COMPONENTS filesystem system)
+  find_package(Boost 1.83 REQUIRED COMPONENTS filesystem)
 else()
   find_package(Boost 1.90 REQUIRED CONFIG COMPONENTS filesystem process)
 endif()
