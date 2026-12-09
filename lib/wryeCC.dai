@@ -1,4 +1,4 @@
-; Modification of "dk-rye.dai" to winter rye as catch crop (CC) for the CatCap project 2020-2022. Modified by Celine Grønning 2025
+; Modification of "dk-rye.dai" to winter rye as catch crop (CC) for the CatCap project 2020-2022. Modified by Celine GrÃ¸nning 2025
 ; NOTES:  The model should only be used as catch crop sown after harvest and with termination in spring, as it is not calibrated with data as main crop. 
 	; The model is calibrated on data from JB3 and JB6 over 2 years under danish weather conditions.
 	; The model is fitted to DAILY weather data input (temp. response) and high germination rate.
@@ -7,7 +7,7 @@
 
 
 (defcrop "wryeCC" default
-(description "Developed by Celine Grønning")
+(description "Developed by Celine GrÃ¸nning")
   (Devel default (EmrTSum  55) ;was 100, changed to match observed emergence. Shallow establishment (broadcast) gives fast germination 
       (DS_Emr   0.01)
       (DSRate1  0.02); was 0.02 to match observed DS development
@@ -99,11 +99,11 @@
 
       (PtLeafCnc (0.00 0.05) (0.33 0.045) (0.50 0.038) (1.28 0.0340) (1.52 0.0210) (1.93 0.0170)) ; match observed max in lit. and CatCap
       (CrLeafCnc (0.0 0.04) (0.33 0.030) (0.50 0.0280) (1.28 0.0280) (1.52 0.0160) (1.93 0.0130)) ; changed according to observed N status at DS 0.33 in N stressed treatments 
-      (NfLeafCnc (0.0 0.03) (0.33 0.0280) (0.50 0.0260) (1.28 0.0055) (1.52 0.0050) (1.93 0.0050)); N treatment response and lit. observations, landsforsøgene are low compared to CatCap measurements  
+      (NfLeafCnc (0.0 0.03) (0.33 0.0280) (0.50 0.0260) (1.28 0.0055) (1.52 0.0050) (1.93 0.0050)); N treatment response and lit. observations, landsforsÃ¸gene are low compared to CatCap measurements
 
       (PtStemCnc (0.0 0.05) (0.33 0.04) (0.50 0.0340) (1.12 0.0300) (1.28 0.060) (1.53 0.0055) (1.93 0.0055)) ; match observed max in lit. and CatCap
       (CrStemCnc (0.0 0.034) (0.33 0.030) (0.50 0.03) (1.12 0.028) (1.28 0.02) (1.53 0.0031) (1.93 0.0025)); changed according to observed N status at DS 0.33 in N stressed treatments (no differentiation between Leaf and stem) - green stems 
-      (NfStemCnc (0.0 0.015) (0.50 0.0150) (1.12 0.0020) (1.28 0.0020) (1.53 0.0020) (1.93 0.0020)); N treatment response and lit. observations, landsforsøgene are low compared to CatCap measurements 
+      (NfStemCnc (0.0 0.015) (0.50 0.0150) (1.12 0.0020) (1.28 0.0020) (1.53 0.0020) (1.93 0.0020)); N treatment response and lit. observations, landsforsÃ¸gene are low compared to CatCap measurements
 
       (PtSOrgCnc (1.12 0.0140) (2.00 0.0140)) 
       (CrSOrgCnc (1.12 0.0120) (2.00 0.0120))  

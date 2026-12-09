@@ -367,6 +367,6 @@
         (Seed original (initial_weight 170 [kg/ha])))
     
 (defcrop "Winter Wheat" "LessN_winterwheat"
-	(Seed original (inital_weight 122 [kg/ha])))
+	(Seed original (initial_weight 122 [kg/ha])))
 
 ;; END

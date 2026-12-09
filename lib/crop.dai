@@ -27,7 +27,8 @@
 (input file "onion_plantingofsets.dai")
 
 (input file "oilseedradish.dai")
+(input file "wrye.dai")
 (input file "wryeCC.dai")
-(input file "hairyvetch.cai")
+(input file "hairyvetch.dai")
 
 ;;; crop.dai ends here
