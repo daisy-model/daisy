@@ -18,6 +18,7 @@ on:
         options:
           - all
           - macos
+          - macos-intel
       publish:
         description: Publish a GitHub release after building artifacts
         required: true
@@ -78,7 +79,7 @@ jobs:
             exit 1
           fi
 
-          if [ "$REQUEST_TARGET_PLATFORM" != "all" ] && [ "$REQUEST_TARGET_PLATFORM" != "macos" ]; then
+          if [ "$REQUEST_TARGET_PLATFORM" != "all" ] && [ "$REQUEST_TARGET_PLATFORM" != "macos" ] && [ "$REQUEST_TARGET_PLATFORM" != "macos-intel" ]; then
             echo "Error: unsupported target_platform '$REQUEST_TARGET_PLATFORM'." >&2
             exit 1
           fi
@@ -191,11 +192,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - runner: macos-latest
-            arch: arm64
-          - runner: macos-15-intel
-            arch: x86_64
+        include: ${{ fromJSON(needs.preflight.outputs.target_platform == 'macos-intel' && '[{"runner":"macos-15-intel","arch":"x86_64"}]' || '[{"runner":"macos-latest","arch":"arm64"}]') }}
     runs-on: ${{ matrix.runner }}
     steps:
       - uses: actions/checkout@v7

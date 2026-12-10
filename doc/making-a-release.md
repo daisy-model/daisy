@@ -15,12 +15,13 @@ The workflow can be started manually from the GitHub Actions page with `workflow
 Choose the `Build packages and publish release` workflow, select a branch, and provide:
 
 * `release_tag`: a stable version tag such as `v7.1.12`
-* `target_platform`: leave this as `all` for a full release dry run, or choose `macos` to only build and notarize the macOS artifacts
+* `target_platform`: leave this as `all` for a full release dry run, choose `macos` to only build and notarize the ARM64 macOS package, or choose `macos-intel` for the Intel macOS package
 * `publish`: leave this as `false` for a dry run
 
 With `publish=false`, the workflow validates the version and uploads workflow artifacts without creating a GitHub release. The `target_platform` input controls whether it builds all platforms or only macOS.
 
 Manual publishing requires `target_platform=all`.
+Intel macOS builds are manual-only and are not included in releases.
 
 ## Apple signing and notarization secrets
 
@@ -72,7 +73,7 @@ Push the new tag to GitHub
 Pushing the tag starts the GitHub release workflow. It will build and publish these release artifacts:
 
 * Linux: `.deb`, `.flatpak`, and the generated documentation PDFs
-* MacOS: `.zip`
+* MacOS (ARM64 only): `.zip`
 * Windows: `.exe` installer and `.zip`
 
 The workflow then creates or updates the GitHub release for that tag and uploads the artifacts.
